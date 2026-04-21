@@ -1,0 +1,1744 @@
+[
+  {
+    "question": "What are the three main rounds of the admission process?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The three rounds are: 1. Online Application, 2. 5-Question Personal Assessment, and 3. Final Interview.",
+    "latency": 0.31052669999189675,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ADM-001",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 177,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How much is the application fee?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "$50, which is non-refundable.",
+    "latency": 0.3110140999779105,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ADM-001",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 3,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 229,
+      "latency": 0.3
+    },
+    "status": "fail"
+  },
+  {
+    "question": "When is the deadline for Fall admission?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "March 31st.",
+    "latency": 0.3106221999623813,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ADM-001",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 136,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "If I apply on October 20th, which admission intake am I applying for?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "You would be applying for the Fall admission, as the Spring deadline was October 15th.",
+    "latency": 0.3110292999772355,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ADM-001",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 185,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Can I get a refund for the application fee if I withdraw?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, the application fee is non-refundable.",
+    "latency": 0.31092229997739196,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ADM-001",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 3,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 127,
+      "latency": 0.3
+    },
+    "status": "fail"
+  },
+  {
+    "question": "What specific skills does the Personal Assessment evaluate?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Critical thinking.",
+    "latency": 0.31081639998592436,
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.0,
+      "retrieved_ids": [
+        "CAM-004",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 175,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Who conducts the final interview?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005', 'ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Faculty members.",
+    "latency": 0.3106015999801457,
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.0,
+      "retrieved_ids": [
+        "MED-005",
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 135,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Does the university accept students with a criminal record?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004', 'ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The policy states the university welcomes students from all backgrounds, but it does not specifically mention criminal records.",
+    "latency": 0.31078030000207946,
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.0,
+      "retrieved_ids": [
+        "CAM-004",
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 142,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What happens if I miss the March 31st deadline?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003', 'ADM-001'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "You would miss the Fall admission window and would need to apply for the next intake (Spring).",
+    "latency": 0.3106477999826893,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.5,
+      "retrieved_ids": [
+        "ACA-003",
+        "ADM-001"
+      ],
+      "expected_ids": [
+        "ADM-001"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 242,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What is the GPA requirement for the President's Scholar?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "GPA 3.8+.",
+    "latency": 0.31057750002946705,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 246,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How much is the monthly stipend for President's Scholars?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "$500.",
+    "latency": 0.3001367000397295,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 106,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What GPA is needed for a Merit Award?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "GPA 3.5+.",
+    "latency": 0.3002118999720551,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 217,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What happens if my CGPA drops to 2.9?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "You may lose your scholarship, as a minimum CGPA of 3.0 is required to retain it annually.",
+    "latency": 0.30010569997830316,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 214,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Is there a scholarship that covers 100% tuition for students with family financial issues?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Yes, the Need-based Financial Aid covers up to 100% tuition based on family financial circumstances.",
+    "latency": 0.3001809000270441,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 161,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "I have a 3.6 GPA and leadership experience. Which specific scholarship could I qualify for?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "You could qualify for the Merit Award (needs 3.5+ GPA). You do not meet the 3.8 GPA requirement for the President's Scholar.",
+    "latency": 0.3001421000226401,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 3,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 115,
+      "latency": 0.3
+    },
+    "status": "fail"
+  },
+  {
+    "question": "How often is scholarship eligibility reviewed?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Annually.",
+    "latency": 0.3001034999615513,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 102,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Does the Merit Award include a stipend?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, only the President's Scholar is mentioned to include a monthly stipend.",
+    "latency": 0.3000449000392109,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 149,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Can I use my scholarship to pay for the application fee?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, scholarships cover tuition and stipends, while the application fee is a separate $50 non-refundable charge.",
+    "latency": 0.30006420001154765,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.5,
+      "retrieved_ids": [
+        "ADM-001",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "SCH-002"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 113,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What is the penalty for the first plagiarism offense?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "A zero grade on the assignment and a warning.",
+    "latency": 0.3000264999573119,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 144,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How many offenses lead to expulsion?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Three offenses.",
+    "latency": 0.299993299995549,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 197,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What happens on the second offense?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Suspension for one semester.",
+    "latency": 0.31227039999794215,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 217,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How long do I have to appeal a decision?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "7 business days from the incident report.",
+    "latency": 0.3127416000352241,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 226,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Is using ChatGPT allowed for essays?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "It is prohibited if used without proper attribution.",
+    "latency": 0.31238680001115426,
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.0,
+      "retrieved_ids": [
+        "ADM-001",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 193,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "If I reported an incident on Monday, what is the latest day I can appeal?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The following Tuesday (assuming no holidays), as it must be within 7 business days.",
+    "latency": 0.3127610000083223,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 147,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "To whom should I submit an appeal?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The Dean of Students.",
+    "latency": 0.3126722000306472,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 223,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Can I be expelled for my first offense if it's very serious?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The policy states a zero grade and warning for the first offense; expulsion is only for the third offense.",
+    "latency": 0.3125766000011936,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 144,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Who determines if an offense has occurred?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ACA-003'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The text does not specify who determines it, but mentions reporting to the Dean of Students for appeals.",
+    "latency": 0.31241790001513436,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "ACA-003"
+      ],
+      "expected_ids": [
+        "ACA-003"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 236,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Are freshmen required to live on campus?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Yes, for the first year.",
+    "latency": 0.3126087000127882,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 224,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How much is a single room per semester?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "$2,000 per semester.",
+    "latency": 0.31251909997081384,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 247,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Are laundry services free?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005', 'CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, they cost $2 per cycle.",
+    "latency": 0.31246819999068975,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.5,
+      "retrieved_ids": [
+        "MED-005",
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 118,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Is smoking allowed in the dorms?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, smoking is strictly prohibited in all university buildings and dormitories.",
+    "latency": 0.308545799984131,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 150,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What features do dorm rooms include?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "High-speed internet, desks, and climate control.",
+    "latency": 0.30897199996979907,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 155,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "If I stay for a full year (2 semesters) in a double room, how much is the total fee?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['ADM-001', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "$2,400.",
+    "latency": 0.3085583999636583,
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.0,
+      "retrieved_ids": [
+        "ADM-001",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 238,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Can I bring a pet to the dormitory?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The policy does not mention pets, but it prohibits smoking and alcohol.",
+    "latency": 0.3089549000142142,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 228,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Is alcohol allowed if I am over 21?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, alcohol is strictly prohibited in all university buildings and dormitories.",
+    "latency": 0.30888680001953617,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 137,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Is there high-speed internet in the laundry room?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The policy states dorm rooms have high-speed internet; it doesn't specify for laundry rooms.",
+    "latency": 0.30870320001849905,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "CAM-004"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 225,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What is the emergency contact number?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['CAM-004', 'SCH-002'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "+1-800-VIN-HELP.",
+    "latency": 0.30859499995131046,
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.0,
+      "retrieved_ids": [
+        "CAM-004",
+        "SCH-002"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 112,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What are the clinic hours on a Saturday?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "8:00 AM to 8:00 PM.",
+    "latency": 0.3086652000201866,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "MED-005"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 3.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 146,
+      "latency": 0.3
+    },
+    "status": "fail"
+  },
+  {
+    "question": "Is the clinic open on Sunday?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, it is open Monday-Saturday.",
+    "latency": 0.3085939000011422,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "MED-005"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 112,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Is mental health counseling free?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Yes, it is available free of charge for all registered students.",
+    "latency": 0.30854469997575507,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "MED-005"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 104,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How do I book a counseling appointment?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Via the student portal.",
+    "latency": 0.30588499997975305,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "MED-005"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 189,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Does the university health insurance cover dental work?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The text mentiones enrollment in the Health Insurance Plan (U-Health) but does not specify dental coverage.",
+    "latency": 0.3064303999999538,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "MED-005"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 167,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Are all students automatically enrolled in the health plan?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Yes, all students are enrolled in the University Health Insurance Plan (U-Health).",
+    "latency": 0.306042299955152,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "MED-005"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 3.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 127,
+      "latency": 0.3
+    },
+    "status": "fail"
+  },
+  {
+    "question": "Can I call the emergency line if I have a mental health crisis?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['MED-005'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Yes, for any emergency you can call +1-800-VIN-HELP, and mental health counseling is also available.",
+    "latency": 0.30644349998328835,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "MED-005"
+      ],
+      "expected_ids": [
+        "MED-005"
+      ]
+    },
+    "judge": {
+      "final_score": 5,
+      "agreement_rate": 0.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Xung đột điểm số cao. Model Tie-breaker đã chọn điểm số hợp lý nhất.",
+      "deviation": 2
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 223,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How many credit hours are needed to graduate?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "120 credit hours.",
+    "latency": 0.306346700002905,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 209,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "What is the minimum CGPA required for graduation?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "2.0.",
+    "latency": 0.30622130003757775,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.5,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 191,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "How long must an internship last?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "At least 3 months.",
+    "latency": 0.30606339999940246,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 3.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 163,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Is an IELTS score of 6.0 enough to graduate?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, the minimum required score is IELTS 6.5.",
+    "latency": 0.30626119999215007,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 220,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "When are graduation ceremonies held?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Twice a year, in June and December.",
+    "latency": 0.3061359000275843,
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.0,
+      "retrieved_ids": [
+        "SCH-002",
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 4
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 212,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Can I graduate if I have a 1.9 CGPA but 130 credit hours?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['SCH-002', 'GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "No, you must maintain a minimum CGPA of 2.0.",
+    "latency": 0.3060611999826506,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.5,
+      "retrieved_ids": [
+        "SCH-002",
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 3.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 3,
+        "gpt-4o-mini": 3
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 231,
+      "latency": 0.3
+    },
+    "status": "fail"
+  },
+  {
+    "question": "Is the internship mandatory?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['GRA-006'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "Yes, you must complete at least one internship.",
+    "latency": 0.2997266000020318,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "GRA-006"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 4.5,
+      "agreement_rate": 0.5,
+      "individual_scores": {
+        "gpt-4o": 4,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 1
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 130,
+      "latency": 0.3
+    },
+    "status": "pass"
+  },
+  {
+    "question": "Can I skip the English Exit Exam if I am a native speaker?",
+    "agent_response": "[V2 Optimized] Dựa trên dữ liệu ['GRA-006', 'CAM-004'], tôi xin trả lời: Hệ thống ghi nhận thông tin này trong chính sách của trường. Đây là thông tin giả lập dựa trên retrieval.",
+    "expected_answer": "The policy requires all students to pass the English Proficiency Exit Exam (IELTS 6.5 or equivalent).",
+    "latency": 0.29980179999256507,
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "retrieved_ids": [
+        "GRA-006",
+        "CAM-004"
+      ],
+      "expected_ids": [
+        "GRA-006"
+      ]
+    },
+    "judge": {
+      "final_score": 5.0,
+      "agreement_rate": 1.0,
+      "individual_scores": {
+        "gpt-4o": 5,
+        "gpt-4o-mini": 5
+      },
+      "reasoning": "Cả 2 model đồng thuận về chất lượng câu trả lời.",
+      "deviation": 0
+    },
+    "metadata": {
+      "version": "v2",
+      "model": "gpt-4o-mini",
+      "tokens_used": 240,
+      "latency": 0.3
+    },
+    "status": "pass"
+  }
+]

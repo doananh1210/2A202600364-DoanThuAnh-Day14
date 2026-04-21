@@ -1,0 +1,45 @@
+{
+  "v1": {
+    "metadata": {
+      "version": "Agent_V1_Base",
+      "total_cases": 52,
+      "timestamp": "2026-04-21 15:07:09",
+      "agent_name": "SupportAgent-v1"
+    },
+    "metrics": {
+      "avg_score": 2.11,
+      "hit_rate": 0.25,
+      "avg_mrr": 0.25,
+      "agreement_rate": 0.61,
+      "avg_latency_sec": 0.51
+    },
+    "usage": {
+      "total_tokens": 9178,
+      "estimated_cost_usd": 0.0014
+    }
+  },
+  "v2": {
+    "metadata": {
+      "version": "Agent_V2_Optimized",
+      "total_cases": 52,
+      "timestamp": "2026-04-21 15:07:10",
+      "agent_name": "SupportAgent-v2"
+    },
+    "metrics": {
+      "avg_score": 4.09,
+      "hit_rate": 0.87,
+      "avg_mrr": 0.82,
+      "agreement_rate": 0.51,
+      "avg_latency_sec": 0.31
+    },
+    "usage": {
+      "total_tokens": 9196,
+      "estimated_cost_usd": 0.0014
+    }
+  },
+  "delta": {
+    "score": 1.98,
+    "hit_rate": 0.62
+  },
+  "decision": "APPROVED"
+}
